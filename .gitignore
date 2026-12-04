@@ -1,3 +1,6 @@
 /task09_gutenberg/venv
 /task09_gutenberg/*.CT
 /task09_gutenberg/*.txt
+/task13_bts_ontime/venv
+/task13_bts_ontime/data/
+.ipynb_checkpoints/
